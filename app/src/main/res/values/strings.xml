@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ProyectoAI</string>
+    <string name="product_name_hint">Nombre del producto</string>
+    <string name="date_hint">Fecha</string>
+    <string name="status_pending">Pendiente de compra</string>
+    <string name="status_purchased">Comprado</string>
+    <string name="filter_by_date">Filtrar por fecha</string>
+    <string name="tab_all">Todos</string>
+    <string name="tab_pending">Pendientes</string>
+    <string name="tab_purchased">Comprados</string>
+    <string name="fab_add_item">Agregar producto</string>
+</resources>
